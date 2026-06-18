@@ -1,16 +1,53 @@
-## Hi there 👋
+# Hi, I'm Samruddhi 👋
 
-<!--
-**SamruddhiPowar5/SamruddhiPowar5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Applied AI Engineer | LLMs & RAG Systems  
+📍 Germany  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 About Me
+I am a Master's student in Artificial Intelligence with a strong focus on building practical AI systems using Large Language Models. My work centers on developing real-time AI assistants and Retrieval-Augmented Generation (RAG) pipelines.
+
+I can apply my skills in designing, developing, and deploying intelligent systems to solve real-world problems.
+---
+
+## 🔧 Tech Stack
+
+### 💻 Programming
+- Python, JavaScript
+
+### 🤖 AI / Machine Learning
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- Prompt Engineering
+
+### ⚙️ Tools & Frameworks
+- OpenAI API
+- LangChain
+- Vector Databases (FAISS, Pinecone)
+
+### 🌐 Other
+- REST APIs
+- Git & GitHub
+
+---
+
+## 🚀 Projects
+
+### 🔹 Realtime AI Assistant
+- LLM agent with tool calling and memory  
+- Real-time web data integration  
+
+### 🔹 RAG Knowledge Assistant
+- Document-based Q&A system  
+- Retrieval-Augmented Generation pipeline  
+
+---
+
+## 📫 Contact
+- Email: samruddhipowar5@gmail.com  
+
+
+---
+
+⭐ *Check out my repositories below!*
